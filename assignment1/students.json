@@ -1,0 +1,42 @@
+[
+    {
+        "name": "Aamon",
+        "scores": [92, 88, 95]
+    },
+    {
+        "name": "Rafaela",
+        "scores": [78, 85, 82]
+    },
+    {
+        "name": "Angela",
+        "scores": [89, 91, 87]
+    },
+    {
+        "name": "Ixia",
+        "scores": [95, 97, 93]
+    },
+    {
+        "name": "Aurora",
+        "scores": [68, 72, 70]
+    },
+    {
+        "name": "Wu Zetian",
+        "scores": [84, 79, 88]
+    },
+    {
+        "name": "Zhuxin",
+        "scores": [90, 86, 92]
+    },
+    {
+        "name": "Ruby",
+        "scores": [76, 81, 79]
+    },
+    {
+        "name": "Alice",
+        "scores": [65, 69, 71]
+    },
+    {
+        "name": "Hanabi",
+        "scores": [98, 96, 99]
+    }
+]
