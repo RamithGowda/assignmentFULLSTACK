@@ -12,8 +12,8 @@
   "type": "commonjs",
   "dependencies": {
     "dotenv": "^17.4.2",
-    "jimp": "^1.6.1",
+    "jimp": "^0.22.12",
     "jsqr": "^1.4.0",
-    "node-telegram-bot-api": "^1.1.0"
+    "node-telegram-bot-api": "^1.1.2"
   }
 }

@@ -2,7 +2,12 @@ require("dotenv").config();
 
 const fs = require("fs");
 const path = require("path");
-const TelegramBot = require("node-telegram-bot-api");
+const tempDir = path.join(__dirname, "temp");
+
+if (!fs.existsSync(tempDir)) {
+    fs.mkdirSync(tempDir);
+}
+const { TelegramBot } = require("node-telegram-bot-api");
 
 const { decodeQR } = require("./qr");
 
@@ -35,11 +40,10 @@ bot.on("photo", async (msg) => {
         const photo =
             msg.photo[msg.photo.length - 1];
 
-        const filePath =
-            await bot.downloadFile(
-                photo.file_id,
-                "./temp"
-            );
+        const filePath = await bot.downloadFile(
+    photo.file_id,
+    tempDir
+);
 
         const qrString =
             await decodeQR(filePath);
